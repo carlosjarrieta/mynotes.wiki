@@ -3,11 +3,11 @@ Para crear folders o namespaces en rails debemos crear la estructura de la sigui
 
 /app/services
 El módulo se escribiría asi:
-`module Services
-  class MyClass
-  end
- end
-`
+**module Services**
+  **class MyClass**
+  **end**
+**end**
+
 **Note:**
 Si el nuevo módulo no carga y arroja el error: **NameError: Uninitialized constant** debemos correr el comando: **bin/spring stop** 
 
