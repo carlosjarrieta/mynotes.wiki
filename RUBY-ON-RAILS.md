@@ -1,3 +1,16 @@
+# Cómo podemos tener un objeto disponible en todas las partes del proyecto rails
+Esto es muy útil cuando queremos por ejemplo pasar el **current_user** o cualquier dato dentro de un módulo, class o un worker de sidekiq:
+
+Se crea una clase dentro de app/models llamada current.rb. El código es el siguiente:
+class Current < ActiveSupport::CurrentAttributes
+  attribute :account, :user
+end
+
+En éste ejemplo, teemos disponible el objeto account y user. Para asignar su valor inicila serría: **Current.user = current_user**
+
+
+
+
 # Manejo de namespaces y módulos
 Para crear folders o namespaces en rails debemos crear la estructura de la siguiente forma: Por ejemplo queremos crear un módulo llamado **Services** 
 
