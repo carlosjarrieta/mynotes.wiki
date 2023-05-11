@@ -14,10 +14,10 @@ En éste ejemplo, teemos disponible el objeto account y user. Para asignar su va
 # Manejo de namespaces y módulos
 Para crear folders o namespaces en rails debemos crear la estructura de la siguiente forma: Por ejemplo queremos crear un módulo llamado **Services** 
 
-/app/services
+/app/services/my_api.rb
 El módulo se escribiría asi:
 
-module Services
+module MyApi
   class MyClass
    ...
   end
