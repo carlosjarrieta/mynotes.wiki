@@ -1,7 +1,7 @@
 # Cómo podemos tener un objeto disponible en todas las partes del proyecto rails
 Esto es muy útil cuando queremos por ejemplo pasar el **current_user** o cualquier dato dentro de un módulo, class o un worker de sidekiq:
 
-Se crea una clase dentro de app/models llamada current.rb. El código es el siguiente:
+Se crea una clase dentro de app/models llamada **current.rb**. El código es el siguiente:
 class Current < ActiveSupport::CurrentAttributes
   attribute :account, :user
 end
