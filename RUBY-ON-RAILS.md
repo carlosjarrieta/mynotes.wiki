@@ -8,4 +8,6 @@ El módulo se escribiría asi:
   end
  end
 `
+**Note:**
+Si el nuevo módulo no carga y arroja el error: **NameError: Uninitialized constant** debemos correr el comando: **bin/spring stop** 
 
