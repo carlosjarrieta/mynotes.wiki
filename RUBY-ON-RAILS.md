@@ -1,3 +1,7 @@
+**Variables (ENV) to Rails Credentials**
+
+`EDITOR='code --wait' bin/rails credentials:edit`
+
 # Cómo podemos tener un objeto disponible en todas las partes del proyecto rails
 Esto es muy útil cuando queremos por ejemplo pasar el **current_user** o cualquier dato dentro de un módulo, class o un worker de sidekiq:
 
